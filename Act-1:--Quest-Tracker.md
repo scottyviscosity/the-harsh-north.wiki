@@ -1,4 +1,4 @@
-# Quest Tracker
+# Act 1: Quest Tracker
 Players should use this page to manage their quests to keep things visible for the group.
 
 ## Main Quests
