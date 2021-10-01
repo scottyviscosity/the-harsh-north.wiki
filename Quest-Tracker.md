@@ -2,16 +2,16 @@
 Players should use this page to manage their quests to keep things visible for the group.
 
 ## Main Quests
-1. A thing
-1. Another Thing
-  - some details
+- [ ] A thing
+- [ ] Another Thing
+  - some details or notes about the quest
 
 ## Side Quests
-1. A thing
-1. Another Thing
-  - some details
+- [ ] A thing
+- [ ] Another Thing
+  - some details or notes about the quest
 
 ## Personal Quests / Goals
-1. A thing
-1. Another Thing
-  - some details
+- [ ] A thing
+- [ ] Another Thing
+  - some details or notes about the quest
