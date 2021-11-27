@@ -1,6 +1,6 @@
 **Primary Characters**
 - [Odem Thorsson](#odem-thorsson)
-- [Ulfrik Thorsson](#ulfrik-thorsson)
+- [Ulfrik Thorsson](#brand-thorsson)
 - [Grom-gil-Gorm, _The Breaker of Swords_](#grom-gil-gorm-_the-breaker-of-swords_)
 - [Urul Bloodless](#urul-bloodless)
 
