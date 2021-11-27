@@ -1,8 +1,8 @@
 # Alrek's Dozen
+<img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/boar/boar-1.png" alt="drawing" width="100"/>
 
 ## Alrek Boarsblood, _The Bearded Boar of Aarvik_
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/949ec3d728af441f99a83823f3228a11.jpg)
-<img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/boar/boar-1.png" alt="drawing" width="100"/>
 
 `TODO: description of the character and his motivations...`
 
