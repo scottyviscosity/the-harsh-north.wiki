@@ -1,4 +1,3 @@
-# Alrek's Crew
 - [Alrek Boarsblood, _The Bearded Boar of Aarvik_](#alrek-boarsblood-_the-bearded-boar-of-aarvik_)
 - [Ulf Sharp](#ulf-sharp)
 - [Gaelrath Mightyblade](#gaelrath-mightyblade)
