@@ -27,7 +27,7 @@
 
 # Sarl
 
-### Grom-gil-Gorm, _The Breaker of Swords_
+## Grom-gil-Gorm, _The Breaker of Swords_
 <img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/b19131f25e184bab8085a64c032e9267.jpg" alt="drawing" width="250"/>
 
 `TODO: description of the character and his motivations...`
