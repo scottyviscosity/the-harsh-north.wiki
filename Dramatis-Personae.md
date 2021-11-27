@@ -18,7 +18,7 @@
 **Notes**
 `TODO: Some notes the party takes about this character...`
 
-### Ulfrik Thorsson
+### Brand Thorsson
 <img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/aac7df0b4f6b477dbd16d61b297e4299.jpg" alt="drawing" width="250"/>
 
 `TODO: description of the character and his motivations...`
