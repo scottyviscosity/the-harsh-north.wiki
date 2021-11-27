@@ -1,10 +1,16 @@
 # Baersonling
 
+<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/a/a3/Wh_main_nor_baersonling_256.png/revision/latest/scale-to-width-down/256?cb=20160601173240" width="100"/>
+
 
 # Bjornling
 
+<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/3/30/Wh_main_nor_bjornling_256.png/revision/latest/scale-to-width-down/256?cb=20160601173246" width="100"/>
+
 
 # Skaeling
+
+<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/b/bd/Wh_main_nor_skaeling_256.png/revision/latest/scale-to-width-down/256?cb=20160601173309" width="100"/>
 
 ## Odem Thorsson
 <img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/8726e7fc6d7048568d4693a4c1e8424e.jpg" alt="drawing" width="250"/>
@@ -27,6 +33,8 @@
 
 
 # Sarl
+
+<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/1/17/Wh_main_nor_sarl_256.png/revision/latest/scale-to-width-down/256?cb=20160601173304" width="100"/>
 
 ## Grom-gil-Gorm, _The Breaker of Swords_
 <img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/b19131f25e184bab8085a64c032e9267.jpg" alt="drawing" width="250"/>

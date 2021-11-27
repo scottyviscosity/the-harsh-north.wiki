@@ -16,14 +16,20 @@
 
 # Kislev
 
+<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/1/17/Wh_main_ksl_kislev_256.png/revision/latest/scale-to-width-down/256?cb=20160601173217" width="100"/>
+
 
 # Marienburg
+
+<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/f/f9/Wh_main_emp_marienburg_crest.png/revision/latest/scale-to-width-down/256?cb=20171009135411" width="100"/>
 
 
 # Bretonian
 
 
 # Norse Dwarves
+
+<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/2/22/Kraka_Drak.png/revision/latest?cb=20210122145607" width="100"/>
 
 <!-- 
 ## Great King Thorgard Cromson
