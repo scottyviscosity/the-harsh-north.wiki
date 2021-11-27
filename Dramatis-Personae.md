@@ -5,5 +5,5 @@
 - [Urul Bloodless](NPCs-Northern-Clans#urul-bloodless)
 
 **Secondary Characters**
-- [Alrek's Crew](NPCs-Alreks-Crew)
+- [Alrek's Dozen](NPCs-Alreks-Crew)
 - [He-Who-Wears-No-Mask](NPCs-Northern-Clans#he-who-wears-no-mask)

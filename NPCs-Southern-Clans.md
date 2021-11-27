@@ -22,7 +22,8 @@
 **Notes**
 `TODO: Some notes the party takes about this character...`
 
-# Alrik's Dozen
+# Alrek's Dozen
+- [Alrek's Dozen](NPCs-Alreks-Crew)
 
 
 # Sarl
