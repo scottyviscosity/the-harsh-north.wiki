@@ -9,6 +9,7 @@
 `TODO: description of the character and his motivations...`
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 # Graeling
@@ -33,6 +34,7 @@
 `TODO: description of the character and his motivations...`
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 <!-- 

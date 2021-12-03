@@ -14,6 +14,7 @@ Alrek is known as a good man. He never took an easy path if he thought it was th
 Not all chiefs fight their own duels (it's a young man's game afterall), so Alrek keeps a champion on hand for such occasions as he needs one. It never hurts to have a feared bastard on hand, as long as he can be made to listen. This is exactly the relationship Alrek shares with Gaelrath, a fighter from the high places come down to make a name for himself across all of Norsca.
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 ## Ulf Sharp
@@ -29,6 +30,7 @@ Ulf has been with Alrek for years now, and is fiercely loyal to Alrek as his sec
 Ulf has never had the itch to settle down (find a wife, make a home, make little ones), probably because soldiering is the only thing he's had a knack for. With hands as red as his and the time he's got left growing shorter and shorter, Ulf is looking to do right by the only family he's had; his crew.
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 ## Gaelrath Mightyblade
@@ -46,6 +48,7 @@ Gaelrath clings to his position greedily, seeing it as an opportunity to grow hi
 Gaelrath's wrath is common knowledge among the crew, with only Alrek and Gav seeming to have a knack for tempering it.
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 ## Gav Better
@@ -60,6 +63,7 @@ Despite having an abnormally high opinion of himself, Gav is well liked among th
 He isn't without his ambitions of course, and has made his close relationship with Gaelrath no secret. Aint but a few times Gav's been heard goading Gaelrath on as he works himself into a rage over one slight or another him on. Other times, Gav'll be the first to lay a friendly hand on shoulder, calming the mad bastard. Who can say which way the wind'll blow between those two.
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 ## Keil Sleepless
@@ -74,6 +78,7 @@ Sometimes a girl is touched by Mother War and is placed in the training square, 
 A shieldmaiden as hard as any man in the Dozen, Keil doesn't take to being underestimated. Though she'll admit looking weak isn't always such a bad thing; look weaker than you are and you can give your foe quite the suprise afterall.
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 ## Whistler
@@ -84,6 +89,7 @@ A shieldmaiden as hard as any man in the Dozen, Keil doesn't take to being under
 A quiet man, who only says what need be said. He's got a talent for stating the obvious and bluntness that'll beat the wit right out of ya. They say he grew in the woods with only a great bear for companionship. Lived like an animal for years until the wars finally stumbled on em. He must'a joined up for lack of any place else to be, but he's a right useful lad to have scouting the woods for you... aint afraid to cut a throat or two neither.
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 ## Rue
@@ -98,6 +104,7 @@ Rue has been with the crew for only a short while, but has settled in nicely. Th
 Not what most would consider a thinker, Rue likes to take direction rather than make big decisions like where to set camp or exactly which fallen tree has the honor of becoming that night's shitting log. His natural bulk and size serves him well in a fight, but it's the ferocity and surprising agility that gets the job done.
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 ## Einar Might
@@ -112,4 +119,5 @@ Being the low man in the crew does come with drawbacks; plenty of lesser duties 
 Wide eyed, eager to please and even more so to prove himself, Einar takes a lesson well and trains like a man possessed. His raw strength is something to speak of, but his endurance may be his greatest edge. Ulf's taken a liking to the boy, relishing the opportunity to share an experience or two.
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`

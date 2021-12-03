@@ -18,6 +18,7 @@
 `TODO: description of the character and his motivations...`
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 ## Brand Thorsson
@@ -26,6 +27,7 @@
 `TODO: description of the character and his motivations...`
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 # Alrek's Dozen
@@ -42,6 +44,7 @@
 `TODO: description of the character and his motivations...`
 
 **Notes**
+
 `TODO: Some notes the party takes about this character...`
 
 # Hillmen
