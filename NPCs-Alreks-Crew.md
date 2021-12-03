@@ -105,7 +105,7 @@ Not what most would consider a thinker, Rue likes to take direction rather than 
 
 - Gear: Warhammer and Shield, Heavy Armor
 
-A farmhand recently passed his test, Einar joined up during a recent weapon take and is still finding his place with the crew. Every story's gotta start somewhere and every crew seems to find a greenhorn or two to fill out its dozen.
+A farmhand recently past his test, Einar joined up during a recent weapon take and is still finding his place with the crew. Every story's gotta start somewhere and every crew seems to find a greenhorn or two to fill out its dozen.
 
 Being the low man in the crew does come with drawbacks; plenty of lesser duties that need be done afterall. Einar seems to find himself the butt of many a joke, though he seems to take it well as far as the crew can tell. All in good fun, of course.
 
