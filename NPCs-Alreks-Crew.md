@@ -5,6 +5,7 @@
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/949ec3d728af441f99a83823f3228a11.jpg)
 
 - Skaeling Chief, Jarl of Aarvik
+- Slightly above average height, thick frame past its prime, favoring the left knee
 - Gear: Arming Sword, Shield, Medium Armor
 
 A native of Aarvik, Alrek Boarsblood has spent years fighting in Odem's campaigns, bringing relative peace and prospertiy back home. He counts himself blessed to have a wife and children to come home to after the campaign season; a place to make things grow. Alrek stays grounded in his community, giving purpose to the endless fighting he finds himself pressed into. It's dark work, but it's made bearable knowing what he's fighting for.
@@ -21,6 +22,7 @@ Not all chiefs fight their own duels (it's a young man's game afterall), so Alre
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/f54606a51a034e8d8b07f231ff79ed77.jpg)
 
 - Alrek's second
+- Average height, wiry frame but still spry for an old boy
 - Gear: Light Mace, Shield, Hunting Bow, Medium Armor
 
 A veteran Northman in his twilight years. The name came about when a younger Ulf used cunning to trick a larger force. His chief was impressed enough to dub him 'Ulf sharpest', though this was soon shortened to Sharp.
@@ -37,6 +39,7 @@ Ulf has never had the itch to settle down (find a wife, make a home, make little
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/d2598139099949369017dbd043fe1cf1.jpg)
 
 - Alrek's Champion
+- Above average height, muscular but evenly built frame for a big man
 - Gear: Greatsword, Light Armor
 
 Gaelrath left the high places to make a great name for himself across Norsca. He had heard tale of the High King's thirst for 'peace' and saw well enough what it'd be taking to get it; and it didn't look much like peace to him. He joined a crew and earned himself a name after taking up the Father of Swords off a Varg-man he bested in a duel on the field of battle.
@@ -54,6 +57,7 @@ Gaelrath's wrath is common knowledge among the crew, with only Alrek and Gav see
 ## Gav Better
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/daaf569983394ac0ad180c9e54627056.jpg)
 
+- Slightly above average height, average frame and build
 - Gear: Arming Sword, Hatchet and Axe, Crossbow, Light Armor
 
 The way you'd hear him tell it, he's the finest blade in the north. Best cook, too. Nobody's better at slipping quiet through the dark, better at laying a battle plan, better at riding a horse or a woman (or a man, for that matter)... well, he's the best braggart, that's for sure. And if he's not better at all the rest, he's close enough noone is keen to test him.
@@ -69,6 +73,7 @@ He isn't without his ambitions of course, and has made his close relationship wi
 ## Keil Sleepless
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/81788073348d4e3385f6b27b132dfec0.jpg)
 
+- Tall for a woman (average height for a male), fit with broad shoulders
 - Gear: Arming Sword, Shield, Javelin, Medium Armor
 
 They say she was meant to have the golden voice, but something went wrong. She can sing a verse to made you bloody-minded and ready for battle, whisper a secret to drive you mad, or say a few words to stop you in your tracks; leave you standing dumb like a hog for the knife. She claims, when she uses the voice, she's just repeating what she hears in her dreams. Maybe that's why she don't sleep much.
@@ -84,6 +89,7 @@ A shieldmaiden as hard as any man in the Dozen, Keil doesn't take to being under
 ## Whistler
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/4c9f8bcb591c4f0585815a7643074a71.jpg)
 
+- Average height, average build if a bit wiry 
 - Gear: Short Sword, Hunting Bow, Light Armor
 
 A quiet man, who only says what need be said. He's got a talent for stating the obvious and bluntness that'll beat the wit right out of ya. They say he grew in the woods with only a great bear for companionship. Lived like an animal for years until the wars finally stumbled on em. He must'a joined up for lack of any place else to be, but he's a right useful lad to have scouting the woods for you... aint afraid to cut a throat or two neither.
@@ -95,6 +101,7 @@ A quiet man, who only says what need be said. He's got a talent for stating the 
 ## Rue
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/bd34d368d41544d697b4b10123c4fb74.jpg)
 
+- Barrel chested and tall with long arms
 - Gear: 2 Knives, Light Armor
 
 Rue plays a critical role in the crew given his unique ability to turn nearly any pile of random food bits into an edible, if not tastey, dish. Though if you ask him to elaborate on just how he approaches the task, you'll get a distant look of confusion and a questionably coherent response.
@@ -110,6 +117,7 @@ Not what most would consider a thinker, Rue likes to take direction rather than 
 ## Einar Might
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/68b2831d90f24e16a589651b890e7182.jpg)
 
+- Average Height, thick build like a wrestler; more shoulders than kneck
 - Gear: Warhammer and Shield, Heavy Armor
 
 A farmhand recently past his test, Einar joined up during a recent weapon take and is still finding his place with the crew. Every story's gotta start somewhere and every crew seems to find a greenhorn or two to fill out its dozen.
