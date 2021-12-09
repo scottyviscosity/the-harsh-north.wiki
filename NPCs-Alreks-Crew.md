@@ -117,12 +117,12 @@ Not what most would consider a thinker, Rue likes to take direction rather than 
 ## Einar Might
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/68b2831d90f24e16a589651b890e7182.jpg)
 
-- Average Height, thick build like a wrestler; more shoulders than kneck
+- Average Height, thick build like a wrestler; more shoulders than neck
 - Gear: Warhammer and Shield, Heavy Armor
 
 A farmhand recently past his test, Einar joined up during a recent weapon take and is still finding his place with the crew. Every story's gotta start somewhere and every crew seems to find a greenhorn or two to fill out its dozen.
 
-Being the low man in the crew does come with drawbacks; plenty of lesser duties that need be done afterall. Einar seems to find himself the butt of many a joke, though he seems to take it well as far as the crew can tell. All in good fun, of course.
+Being the low man in the crew has its downside; plenty of lesser duties that need be done afterall. Einar seems to find himself the butt of many a joke, though he seems to take it well as far as the crew can tell. All in good fun, of course.
 
 Wide eyed, eager to please and even more so to prove himself, Einar takes a lesson well and trains like a man possessed. His raw strength is something to speak of, but his endurance may be his greatest edge. Ulf's taken a liking to the boy, relishing the opportunity to share an experience or two.
 
