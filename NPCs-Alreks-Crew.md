@@ -8,7 +8,7 @@
 - Slightly above average height, thick frame past its prime, favoring the left knee
 - Gear: Arming Sword, Shield, Medium Armor
 
-A native of Aarvik, Alrek Boarsblood has spent years fighting in Odem's campaigns, bringing relative peace and prospertiy back home. He counts himself blessed to have a wife and children to come home to after the campaign season; a place to make things grow. Alrek stays grounded in his community, giving purpose to the endless fighting he finds himself pressed into. It's dark work, but it's made bearable knowing what he's fighting for.
+A native of Aarvik, Alrek Boarsblood has spent years fighting in Odem's campaigns, bringing relative peace and prosperity back home. He counts himself blessed to have a wife and children to come home to after the campaign season; a place to make things grow. Alrek stays grounded in his community, giving purpose to the endless fighting he finds himself pressed into. It's dark work, but it's made bearable knowing what he's fighting for.
 
 Alrek is known as a good man. He never took an easy path if he thought it was the wrong one. He never stepped back from a fight if he thought it's what needed doing; if he thought it was right. Sticking with your crew and fighting for your chief is what keeps you from getting yourself killed.
 
