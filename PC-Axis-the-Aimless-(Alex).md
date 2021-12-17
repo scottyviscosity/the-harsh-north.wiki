@@ -1,6 +1,6 @@
 # Axis - Alex
 
-## # Description
+## Description
 
 ![](https://i.pinimg.com/564x/ea/ac/c2/eaacc287b07f5fd95f05a27f594e05da.jpg)
 
@@ -12,3 +12,12 @@
 * Feats: Exotic Weapon Proficiency (Greatsword), Power Attack
 * Flaws: 
 * Combat Style / Specialty: Two axes when not taking an encounter seriously, greatsword when either the target is obviously a critical threat or Axis gets down to somewhere around half health.
+
+## Backstory
+
+
+
+- physical appearance
+- attitude and personality
+- goals
+- history
