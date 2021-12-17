@@ -3,13 +3,8 @@
 <!-- [[images/Kits-Chris.jpg]] -->
 <img src="images/Kits-Chris.jpg" alt="drawing" width="250"/>
 
-## Backstory
-
-:warning: In Progress
-- physical appearance
-- attitude and personality
-- goals
-- history
+## Description
+A veteran Northman in his twilight years. The name came about when a younger Ulf used cunning to trick a larger force. His chief was impressed enough to dub him 'Ulf sharpest', though this was soon shortened to Sharp.
 
 ## Details
 
@@ -21,7 +16,18 @@
 - **Flaws:**
 - **Combat Style / Specialty:**
 
-### Backstory
+## Backstory
+Ulf has been with Alrek for years now, and is fiercely loyal to Alrek as his second. He keeps the crew in line and watches for knives in Alrek's back so he don't have to. He is well respected by the crew for knowing his business and never being shy with sharing.
+
+Ulf has never had the itch to settle down (find a wife, make a home, make little ones), probably because soldiering is the only thing he's had a knack for. With hands as red as his and the time he's got left growing shorter and shorter, Ulf is looking to do right by the only family he's had; his crew.
+
+:warning: In Progress
+- physical appearance
+- attitude and personality
+- goals
+- history
+
+### The First Rage
 
 Drek is born to {father} and {mother}, and is the 4th of 5 children. His family lives along the coast and provides fish for the nearby village of {village name}, and the father and eldest brother are often called to join raiding expeditions.
 
