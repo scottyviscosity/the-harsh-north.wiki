@@ -1,7 +1,7 @@
-Description# 
+# Description
 
 
-Details# 
+## Details# 
 
 * Class: Barbarian
 * Stats: Str 18, Dex 12, Con 14, Int 12, Wis 10, Cha 18
