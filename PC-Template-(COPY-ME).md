@@ -35,8 +35,10 @@ A veteran Northman in his twilight years. The name came about when a younger Ulf
 > - physical appearance
 > - attitude and personality
 > - goals
+> - how did you join the crew, why? Could be respect for Alrik, referral by another member, convenience, a weapon take (recruitment), or even a life debt from a lost duel. Join for money, action, fame, brotherhood, duty to clan, proximity to the High King, etc.
 > - history
 > - allies/enemies and disposition to specific groups or individuals
+> - family, dependents, home, land ownership
 
 _Example:_
 _(I'd hope for more from a player character, but this is an NPCs example)_
