@@ -1,7 +1,10 @@
 # Drekits "Drek" Amberbane - Chris
-[[images/Kits-Chris.jpg]]
+
+<!-- [[images/Kits-Chris.jpg]] -->
+<img src="images/Kits-Chris.jpg" alt="drawing" width="250"/>
 
 ## Backstory
+
 :warning: In Progress
 - physical appearance
 - attitude and personality
@@ -9,13 +12,14 @@
 - history
 
 ## Details
+
 :warning: TBD
-- **Class:** 
+- **Class:**
 - **Stats:** Str 10, Dex 10, Con 10, Int 10, Wis 10, Cha 10
 - **Skills:** Spot 3, Listen 3
-- **Feats:** 
-- **Flaws:** 
-- **Combat Style / Specialty:** 
+- **Feats:**
+- **Flaws:**
+- **Combat Style / Specialty:**
 
 ### Backstory
 
@@ -55,7 +59,7 @@ Every heavy step he feels the drums in his chest, filling him with dread and awe
 
 *thud*
 
-Drek is thrown back as if kicked in the chest. In his chest he feels the fire burning, consuming all. Drek opens his eyes to a smokey sunset, the smell of fire dominates his senses. From the corner of his eyes he sees the chaos around him, his village under attack. Drek notices a man in strange garb walking towards him with shackles in hand, his in tent clear to capture him as a thrall.
+Drek is thrown back as if kicked in the chest. In his chest he feels the fire burning, consuming all. Drek opens his eyes to a smokey sunset, the smell of fire dominates his senses. From the corner of his eyes he sees the chaos around him, his village under attack. Drek notices a man in strange garb walking towards him with shackles in hand, his intent clear to capture him as a thrall.
 
 "Don't make me kick yeh again, boy, and we'll get yeh to your new home safe an sound"
 
