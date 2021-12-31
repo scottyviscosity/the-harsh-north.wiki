@@ -2,7 +2,6 @@
 
 # `character-name` - `player-name`
 
-<!-- [[images/Kits-Chris.jpg]] -->
 <img src="https://i.pinimg.com/564x/11/9a/d0/119ad04741a1092cc6d395f5f92dd733.jpg" alt="drawing" width="250"/>
 
 ## Description
