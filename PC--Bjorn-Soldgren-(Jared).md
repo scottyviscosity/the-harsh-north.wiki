@@ -18,24 +18,22 @@ A veteran Northman in his twilight years. The name came about when a younger Ulf
 
 - **Class:** Barbarian
 - **Stats:** Str 16, Dex 12, Con 14, Int 8, Wis 12, Cha 10
-- **Skills:** Spot 3, Listen 3 ???
-- **Feats:**
+- **Skills:** Climb 1 Craft 1 Intimate 1 Jump 1 Knowledge 1 Ride 1 Search 3 Spot 2 Swim 3 Sailor 2
+- **Feats:**Power attack, Cleave, Weapon Focus, Parry
 - **Flaws:**
-- **Combat Style / Specialty:**
-- **Default Defense:** Dodge or Parry
+- **Combat Style / Specialty:** Polearms
+- **Default Defense:** Parry
 
 ## Backstory
 
 > A more detailed description of your character, where he's been, and what drives him.
 > 
 > What to cover:
-> - physical appearance
-> - attitude and personality
-> - goals
-> - how did you join the crew, why? Could be respect for Alrik, referral by another member, convenience, a weapon take (recruitment), or even a life debt from a lost duel. Join for money, action, fame, brotherhood, duty to clan, proximity to the High King, etc.
-> - history
-> - allies/enemies and disposition to specific groups or individuals
-> - family, dependents, home, land ownership
+> - 6' 5"
+> - Aggresive, curious, materialistic.
+> - Wants to travel the world and bring back its riches.
+> - Bjorn believes that his tribe is the center of the world, and all other races/civilizations are inferior. He desires to bring the worlds riches back with him.
+
 
 _Example:_
 _(I'd hope for more from a player character, but this is an NPCs example)_
