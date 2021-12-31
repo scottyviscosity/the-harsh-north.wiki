@@ -1,8 +1,12 @@
-# `Selby Dolph` - `Andrew`
+# `shadow-come-to-light` - `Andrew`
 
 <img src="https://i.imgur.com/tWsiavW.jpg" alt="drawing" width="250"/>
 
 ## Description (In Progress)
+
+Notes:
+- Regional Culture: Wildmen
+- Formerly "Selby Dolph"
 
 > A short blurb about the character that summarizes them by way of introduction to another person. I think of this as what someone might say when pointing you out in a group. "Oh that's Ulf sharp over there... I heard he did such and such"
 > 
