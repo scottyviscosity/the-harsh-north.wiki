@@ -4,9 +4,12 @@
 
 ## Description (In Progress)
 
-Notes:
-- Regional Culture: Wildmen
+Thoughts:
 - Formerly "Selby Dolph"
+- Regional Culture: Wildmen
+- Religion: Tzeentch
+- Lesser clan was mostly wiped out
+- Moved on with nothing left to make a living doing what I know
 
 > A short blurb about the character that summarizes them by way of introduction to another person. I think of this as what someone might say when pointing you out in a group. "Oh that's Ulf sharp over there... I heard he did such and such"
 > 
@@ -20,7 +23,7 @@ A veteran Northman in his twilight years. The name came about when a younger Ulf
 
 ## Details (In Progress)
 
-- **Class:**
+- **Class:** Rogue
 - **Stats:** Str 10, Dex 10, Con 10, Int 10, Wis 10, Cha 10
 - **Skills:** Spot 3, Listen 3
 - **Feats:**
