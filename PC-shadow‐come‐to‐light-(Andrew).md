@@ -9,7 +9,7 @@ Thoughts:
 - Regional Culture: Wildmen
 - Religion: Tzeentch
 - Lesser clan was mostly wiped out
-- Moved on with nothing left to make a living doing what I know
+- Moved on with nothing left to make a living doing what he knows
 
 > A short blurb about the character that summarizes them by way of introduction to another person. I think of this as what someone might say when pointing you out in a group. "Oh that's Ulf sharp over there... I heard he did such and such"
 > 
