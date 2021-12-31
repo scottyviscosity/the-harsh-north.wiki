@@ -1,6 +1,6 @@
 # `Axis` - `Alex`
 
-<img src="https://i.pinimg.com/564x/ea/ac/c2/eaacc287b07f5fd95f05a27f594e05da.jpg" alt="drawing" width="400"/>
+<img src="https://i.pinimg.com/564x/ea/ac/c2/eaacc287b07f5fd95f05a27f594e05da.jpg" alt="drawing" width="350"/>
 
 ## Description
 
