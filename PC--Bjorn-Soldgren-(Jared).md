@@ -16,7 +16,6 @@ A veteran Northman in his twilight years. The name came about when a younger Ulf
 
 ## Details
 
-
 > **DM's Reminder:**
 > - Start at level two, max hitpoints
 > - Don't forget to take [racial bonuses](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#races) into account for stats, skill points, and feats
