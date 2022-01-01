@@ -16,6 +16,14 @@ A veteran Northman in his twilight years. The name came about when a younger Ulf
 
 ## Details
 
+> **DM's Reminder:**
+> - Start at level two, max hitpoints
+> - Don't forget to take [racial bonuses](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#races) into account for stats, skill points, and feats
+> - Page 39 in the "Level-Dependent Benefits" section shows max skill ranks and level dependent bonus feats and stat increases as you level.
+> - [Feats and Flaws](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
+> - [Contacts](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
+> - [Fate Points](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
+
 - **Class:** Barbarian
 - **Stats:** Str 18, Dex 12, Con 14, Int 12, Wis 10, Cha 8
 - **Skills:** Climb 5, Hide 5, Listen 5, Move Silently 5, Spot 5, Survival 5
