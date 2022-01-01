@@ -8,6 +8,14 @@ A veteran Northman in his twilight years. The name came about when a younger Ulf
 
 ## Details
 
+> **DM's Reminder:**
+> - Start at level two, max hitpoints
+> - Don't forget to take [racial bonuses](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#races) into account for stats, skill points, and feats
+> - Page 39 in the "Level-Dependent Benefits" section shows max skill ranks and level dependent bonus feats and stat increases as you level.
+> - [Feats and Flaws](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
+> - [Contacts](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
+> - [Fate Points](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
+
 :warning: TBD
 - **Class:**
 - **Stats:** Str 10, Dex 10, Con 10, Int 10, Wis 10, Cha 10
@@ -15,6 +23,7 @@ A veteran Northman in his twilight years. The name came about when a younger Ulf
 - **Feats:**
 - **Flaws:**
 - **Combat Style / Specialty:**
+
 
 ## Backstory
 Ulf has been with Alrek for years now, and is fiercely loyal to Alrek as his second. He keeps the crew in line and watches for knives in Alrek's back so he don't have to. He is well respected by the crew for knowing his business and never being shy with sharing.
@@ -26,6 +35,11 @@ Ulf has never had the itch to settle down (find a wife, make a home, make little
 - attitude and personality
 - goals
 - history
+- how did you join the crew? Why? How long ago? This could be respect for Alrik, referral by another member, convenience, a weapon take (recruitment), or even a life debt from a lost duel. Join for money, action, fame, brotherhood, duty to clan, proximity to the High King, etc.
+- allies/enemies and disposition to specific groups or individuals
+- Assuming you're from Skaeling, which minor tribe would you like to belong to? You can make up a minor one if you'd like, or even have none if you're a drifter.
+- Any immediate family, dependents, home, land ownership?
+- any existing reputation? What about for his family?
 
 ### The First Rage
 
