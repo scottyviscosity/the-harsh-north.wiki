@@ -4,7 +4,7 @@
 
 ## Description
 
-> A short blurb about the character that summarizes them by way of introduction to another person. I think of this as what someone might say when pointing you out in a group. "Oh that's Ulf sharp over there... I heard he did such and such"
+> "Alrek's brooder, that one.  Thinks surviving is the worst thing a man can do.  Maybe he's right, though that greatsword of his doesn't give many men time to spare it much thought."
 > 
 > Things you might include or hint at:
 > - what your name might mean if you've got one
