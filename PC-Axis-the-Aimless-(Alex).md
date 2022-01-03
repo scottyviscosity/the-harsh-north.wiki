@@ -11,7 +11,6 @@
 > - physical appearance, age, size
 > - attitude and personality
 
-_Example:_
 "Alrek's brooder, that one.  Thinks surviving is the worst thing a man can do.  Maybe he's right, though that greatsword of his doesn't give many men time to spare it much thought." - Ulf Sharp
 
 ## Details
