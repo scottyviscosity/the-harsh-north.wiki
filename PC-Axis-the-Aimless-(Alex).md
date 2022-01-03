@@ -4,7 +4,7 @@
 
 ## Description
 
-> "Alrek's brooder, that one.  Thinks surviving is the worst thing a man can do.  Maybe he's right, though that greatsword of his doesn't give many men time to spare it much thought."
+> 
 > 
 > Things you might include or hint at:
 > - what your name might mean if you've got one
@@ -12,7 +12,7 @@
 > - attitude and personality
 
 _Example:_
-A veteran Northman in his twilight years. The name came about when a younger Ulf used cunning to trick a larger force. His chief was impressed enough to dub him 'Ulf sharpest', though this was soon shortened to Sharp.
+"Alrek's brooder, that one.  Thinks surviving is the worst thing a man can do.  Maybe he's right, though that greatsword of his doesn't give many men time to spare it much thought." - Ulf Sharp
 
 ## Details
 
