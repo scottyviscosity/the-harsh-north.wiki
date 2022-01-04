@@ -3,11 +3,13 @@
 <!-- [[images/Kits-Chris.jpg]] -->
 <img src="images/Kits-Chris.jpg" alt="drawing" width="250"/>
 
-## Backstory
+## Description
 
 Drek is a man in his 20s, shoulder length black hair which he keeps in a top-knot with the sides of his head shaven, and wears a leather vest and trousers. He is a blacksmith who learned from his father, but has since begun a mission to find who attacked his town when he was a boy. They bore the colors of Graelings, but with a sigil of a black wolf no one had seen before. It is Drek's goal to find the man responsible for this and get revenge.
 
 Drek is headstrong and is ready to throw himself into any situation before he knows where he'll land.
+
+## Details
 > **DM's Reminder:**
 > - Start at level two, max hitpoints
 > - Don't forget to take [racial bonuses](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#races) into account for stats, skill points, and feats
@@ -26,7 +28,8 @@ Drek is headstrong and is ready to throw himself into any situation before he kn
 - Assuming you're from Skaeling, which minor tribe would you like to belong to? You can make up a minor one if you'd like, or even have none if you're a drifter.
 - Any immediate family, dependents, home, land ownership?
 - any existing reputation? What about for his family?
-## Description
+
+## Backstory
 
 Parents: Dramund and Ansa Amberbane
 
