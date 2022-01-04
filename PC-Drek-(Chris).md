@@ -18,18 +18,18 @@ Drek is headstrong and is ready to throw himself into any situation before he kn
 > - [Contacts](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
 > - [Fate Points](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
 
-:warning: In Progress
-- physical appearance
-- attitude and personality
-- goals
-- history
-- how did you join the crew? Why? How long ago? This could be respect for Alrik, referral by another member, convenience, a weapon take (recruitment), or even a life debt from a lost duel. Join for money, action, fame, brotherhood, duty to clan, proximity to the High King, etc.
-- allies/enemies and disposition to specific groups or individuals
-- Assuming you're from Skaeling, which minor tribe would you like to belong to? You can make up a minor one if you'd like, or even have none if you're a drifter.
-- Any immediate family, dependents, home, land ownership?
-- any existing reputation? What about for his family?
-
 ## Backstory
+
+> :warning: In Progress
+> - physical appearance
+> - attitude and personality
+> - goals
+> - history
+> - how did you join the crew? Why? How long ago? This could be respect for Alrik, referral by another member, convenience, a weapon take (recruitment), or even a life debt from a lost duel. Join for money, action, fame, brotherhood, duty to clan, proximity to the High King, etc.
+> - allies/enemies and disposition to specific groups or individuals
+> - Assuming you're from Skaeling, which minor tribe would you like to belong to? You can make up a minor one if you'd like, or even have none if you're a drifter.
+> - Any immediate family, dependents, home, land ownership?
+> - any existing reputation? What about for his family?
 
 Parents: Dramund and Ansa Amberbane
 
