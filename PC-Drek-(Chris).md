@@ -29,11 +29,12 @@ Drek is headstrong and is ready to throw himself into any situation before he kn
 ## Description
 
 Parents: Dramund and Ansa Amberbane
+
 Drekits grew up in a small mountain village named Hofsfell next to a small lake which forms the beginnings of a river. The village is small but defensible, not that any armed forces would make the journey up the mountain to sack the respectably modest village. Lake Skuld is deceptively deep and crystal clear to where the rocks at the bottom look several feet away but can be dozens feet deep. Near the center of the lake is a perfectly round hole which no light escapes. Not even the longest fishing lines have been able to reach the bottom, and it is from this well that the warm lake was formed. The well is known as The Eye of the Skuld (future), and never freezes even during the harshest winters.
 
 Dramund and Ansa were outsiders who came to this village about 20 years prior while pregnant with Drekits. Little is spoken about their life before they traveled to the village, but they were quickly welcomed to the village if in part due to Dramund's ability as a smithy.
 
-Drekits grey up around the forge and began earning his living in the village by mining iron ore for his father to craft into supplies for the town by the age of 12. Over the years he learned from his father how to make various weapons, and when Drekits was 16 he had crafted his own heavy mace to train with the town guard with. Drek has a good relationship with his parents
+Drekits grew up around the forge and began earning his living in the village by mining iron ore for his father to craft into supplies for the town by the age of 12. Over the years he learned from his father how to make various weapons, and when Drekits was 16 he had crafted his own heavy mace to train with the town guard with. Drek has a good relationship with his parents
 
 ### The First Rage
 
