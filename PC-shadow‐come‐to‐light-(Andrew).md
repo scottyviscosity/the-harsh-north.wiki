@@ -10,23 +10,48 @@
 - Appearance: Lean, scarred
 - Attitude: Often quiet, but easily agitated with a short fuse
 
-## Details (In Progress)
+## Details
 
-> **DM's Reminder:**
-> - Start at level two, max hitpoints
-> - Don't forget to take [racial bonuses](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#races) into account for stats, skill points, and feats
 > - Page 39 in the "Level-Dependent Benefits" section shows max skill ranks and level dependent bonus feats and stat increases as you level.
-> - [Feats and Flaws](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
-> - [Contacts](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
-> - [Fate Points](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
 
 - **Class:** Rogue
-- **Stats:** Str 10, Dex 10, Con 10, Int 10, Wis 10, Cha 10
-- **Skills:** Spot 3, Listen 3
+- **Stats:** Str 12, Dex 18, Con 10, Int 14, Wis 8, Cha 12
+- **Skills:**
+  - Balance 2
+  - Climb 3
+  - Concentration 1
+  - Craft (Herbalism) 1
+  - Decipher Script 1
+  - Diplomacy 2
+  - Disable Device 1
+  - Escape Artist 2
+  - Forgery 1
+  - Gather Information 2
+  - Hide 3
+  - Intimidate 4
+  - Jump 2
+  - Knowledge (Arcana) 1
+  - Knowledge (Local) 1
+  - Knowledge (Nobility) 1
+  - Listen 4
+  - Move Silently 3
+  - Open Lock 3
+  - Search 2
+  - Sense Motive 4
+  - Sleight of Hand 1
+  - Spot 1
+  - Tumble 1
+  - Use Rope 2
 - **Feats:**
+  - Eyes of the Cata (See well in low-light)
+  - Alertness (+2 on Listen & Spot)
+  - Stealthy (+2 on Hide/Move Silently)
+  - Point Blank Shot (+1 on ATK/DMG rolls up to 30ft)
 - **Flaws:**
+  - Bitter (-1 healing from ally's class feature/spell/spell-like ability)
 - **Combat Style / Specialty:**
-- **Default Defense:** Dodge or Parry
+  - Finesse/Ranged
+- **Default Defense:** Dodge
 
 ## Backstory
 
