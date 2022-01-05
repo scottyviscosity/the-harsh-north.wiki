@@ -31,7 +31,7 @@ A dependable ally and capable chief, Bodvar is one to look to when a friendly ha
 - Above average height, evenly built
 - Gear: Heavy Mace, Shield, Heavy Armor
 
-### Rise
+**Rise**
 It is Odem Thorsson who sits upon Hunlaf's chair in Olricstaad. The leader of Clan Wolfclaw, with the very blood of Olric himself running through his veins, Odem took his fathers seat when Mother War finally blessed him with her kiss. The early years of Odem's rein were filled with tumult as he sought to prove to the clans of Norsca he had iron in him. He strove to return stolen Norscan lands from the grip of invaders from the Empire.
 
 Odem's father, Erik, was a strong king but Norsca had suffered several defeats at the hands of the empire as they pushed north claiming numerous key ports across the southern border, establishing a foothold in southeastern Sarl lands along the River Dypvann (Groene), and settling a fortress town there called Gotland. Erik died in failed attempt to push the Empire out of the Sarl foothold in a single decisive battle. 
@@ -40,7 +40,7 @@ Avoiding the temptation to throw his forces upon the fortress his father failed 
 
 Once the fighting in the ports had concluded, Odem caved to temptation and chose to turn south and raid the homeland of the Empire in an effort to drain them of thirst for Norscan land and conflict. Ultimately the Empire was driven out of Norsca and most of the North saw him as a liberator. However, the Sarls were embittered and saw Odem as an opportunist building his name on the heap of Sarl bodies who died without aid.
 
-### Legacy
+**Legacy**
 It has been more than two decades now. Norsca and the Skaeling particular have enjoyed relative peace and prosperity. Seeking to improve life for all Norscans, Odem has commissioned great public works throughout Norsca mimmicking those found by their Southern Neighbors. Projects ranged from improved roads, clearing more farmland, and strengthening defenses. A noble vision to be sure... if you ignore the reality that most of this work has seemed to primarily benefit Skaeling lands.
 
 As he concludes many of the projects which will define Odem's reign as High Kind, Odem's focus has shifted to securing Hunlaf's chair for his son, Brand. Throughout the years of prosperity, Odem's grip on Norsca has deminished as the Carls turned from lives of war to lives of plenty. Many of the grizzled men who made of Odem's Named Men during his early reign have retired or passed on. He is obsessed with giving his son the opportunity he needs to make a name of his own, and surrounding him with Named Men of his own who may help him secure Norsca.
