@@ -12,8 +12,6 @@
 
 ## Details
 
-> - Page 39 in the "Level-Dependent Benefits" section shows max skill ranks and level dependent bonus feats and stat increases as you level.
-
 - **Class:** Rogue
 - **Stats:** Str 12, Dex 18, Con 10, Int 14, Wis 8, Cha 12
 - **Skills:**
