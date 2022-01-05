@@ -106,7 +106,7 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 ## Geo Glad "Fingers"
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/36dbf5ea884c48dbb6479cfd5d97f98a.jpg)
 
-- Short and plump with olive skin
+- Short, pot bellied man with olive skin
 - Gear: Cutlass, Light Armor
 
 The half-Bretonian spends more of his time as the merchant captain of the Wind Serpent, though he does regularly find himself along on impromptu raids as opportunities present themselves. That's what you could call him; an opportunist. Some have said he'd steal the rot off a corpse, but what would they know of the intricacies of business? Sure somebody's always gotta take on the losing side of a deal for there to be a winner, but how else will Fingers come across enough coin to make his retirement back in Bretonnia, away from all this nonsense?
