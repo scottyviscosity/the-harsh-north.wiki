@@ -6,7 +6,7 @@
 
 - Age: 23
 - Height: 5'9"
-- Weight: 200lbs
+- Weight: 190lbs
 - Appearance: Lean, scarred
 - Attitude: Often quiet, but easily agitated with a short fuse
 
