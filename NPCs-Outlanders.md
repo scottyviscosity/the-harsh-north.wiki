@@ -8,10 +8,12 @@
 
 ## Hildebrand Lustenberger
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/40a564c57c0d4336b87c86e20c6eced3.jpg)
+-->
 
 ## Sir Diethard Mommsen
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/9970f1a5c1404fcdb5018d39e03ef656.jpg)
--->
+
+Odem's Emperial informant.
 
 
 # Kislev
