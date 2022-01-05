@@ -8,7 +8,7 @@
 <img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/3/30/Wh_main_nor_bjornling_256.png/revision/latest/scale-to-width-down/256?cb=20160601173246" width="100"/>
 
 ## Bodvarr Strongfist
-![Avatar](../assets/avatars/2e1fdb2c7b7b421181e1560ac2f87d14.jpg)
+![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/2e1fdb2c7b7b421181e1560ac2f87d14.jpg)
 
 - Average height, lean frame
 - Gear: Hunting spear, Shield, Light Armor
