@@ -8,7 +8,7 @@
 - Height: 5'9"
 - Weight: 190lbs
 - Appearance: Lean, scarred
-- Attitude: Often quiet, but easily agitated with a short fuse
+- Attitude: Often quiet/relaxed, but easily agitated with a short fuse
 
 ## Details
 
