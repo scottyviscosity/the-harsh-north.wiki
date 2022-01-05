@@ -63,7 +63,7 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 `TODO: Some notes the party takes about this character...`
 
 ## Siggurd Three-ways
-![Avatar](../assets/avatars/588226d704f84e61b002bc739590389b.jpg)
+![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/588226d704f84e61b002bc739590389b.jpg)
 
 **Notes**
 
@@ -102,10 +102,19 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 
 
 # Other
-<!--
+
 ## Geo Glad "Fingers"
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/36dbf5ea884c48dbb6479cfd5d97f98a.jpg)
 
+- Short and plump with olive skin
+- Gear: Cutlass, Light Armor
+
+The half-Bretonian spends more of his time as the merchant captain of the Wind Serpent, though he does regularly find himself along on impromptu raids as opportunities present themselves. That's what you could call him; an opportunist. Some have said he'd steal the rot off a corpse, but what would they know of the intricacies of business? Sure somebody's always gotta take on the losing side of a deal for there to be a winner, but how else will Fingers come across enough coin to make his retirement back in Bretonnia, away from all this nonsense?
+
 ## Rigrat
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/e3cf31d396e74c4996366601558b5822.jpg)
--->
+
+- Average height, wiry build
+- Gear: Hatchet, Cutlass, Light Armor
+
+A prime example of what it means to live the life of a raider, Rigrat has served on merchant vessels, lead raids in the Old World, and even held out sieges. He'll never pass at the opportunity for a drink, or to pass off his work to others. A wiser man might think he actually avoids conflict, but he'll only tell you he's waiting for the opportune moment. He lives for excitement, but most of all glory.
