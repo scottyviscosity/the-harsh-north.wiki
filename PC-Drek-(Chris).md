@@ -9,7 +9,8 @@ Drek is a man in his 20s, shoulder length black hair which he keeps in a top-kno
 
 Drek is headstrong and is ready to throw himself into any situation before he knows where he'll land.
 
-## Details
+When Drek turned 19 he left his village against his mother's wishes to search for the attackers that killed his father. He is quickly faced with reality that the world is a much larger place than his village, and he will need to learn proper fighting to survive. He joins Alrik's crew to hone his skills and continue his search for any clue that might lead to his father's murderer.
+
 > **DM's Reminder:**
 > - Start at level two, max hitpoints
 > - Don't forget to take [racial bonuses](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#races) into account for stats, skill points, and feats
@@ -18,26 +19,7 @@ Drek is headstrong and is ready to throw himself into any situation before he kn
 > - [Contacts](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
 > - [Fate Points](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
 
-- **Class:**
-- **Stats:** Str 10, Dex 10, Con 10, Int 10, Wis 10, Cha 10
-- **Skills:** Spot 3, Listen 3
-- **Feats:**
-- **Flaws:**
-- **Combat Style / Specialty:**
-- **Default Defense:** Dodge or Parry
-
-## Backstory
-
-> :warning: In Progress
-> - physical appearance
-> - attitude and personality
-> - goals
-> - history
-> - how did you join the crew? Why? How long ago? This could be respect for Alrik, referral by another member, convenience, a weapon take (recruitment), or even a life debt from a lost duel. Join for money, action, fame, brotherhood, duty to clan, proximity to the High King, etc.
-> - allies/enemies and disposition to specific groups or individuals
-> - Assuming you're from Skaeling, which minor tribe would you like to belong to? You can make up a minor one if you'd like, or even have none if you're a drifter.
-> - Any immediate family, dependents, home, land ownership?
-> - any existing reputation? What about for his family?
+## Description
 
 Parents: Dramund and Ansa Amberbane
 
@@ -45,7 +27,7 @@ Drekits grew up in a small mountain village named Hofsfell next to a small lake 
 
 Dramund and Ansa were outsiders who came to this village about 20 years prior while pregnant with Drekits. Little is spoken about their life before they traveled to the village, but they were quickly welcomed to the village if in part due to Dramund's ability as a smithy.
 
-Drekits grew up around the forge and began earning his living in the village by mining iron ore for his father to craft into supplies for the town by the age of 12. Over the years he learned from his father how to make various weapons, and when Drekits was 16 he had crafted his own heavy mace to train with the town guard with. Drek has a good relationship with his parents
+Drekits grey up around the forge and began earning his living in the village by mining iron ore for his father to craft into supplies for the town by the age of 12. Dramund was killed before passing on any skill in the forge, but Drek learned proper maintenance of weapons
 
 ### The First Rage
 
@@ -107,6 +89,10 @@ Around him he sees the village guard fighting back against an enemy that outnumb
 
 *thud*
 
-The battle begins to blur, the fire and blood overwhelm Drek's senses. He is fighting with the guard but knows not how long. Drek encounters a man several times in the fighting, each time he gets away. This man carries the largest shield Drek has ever seen made of a light but incredibly hard metal he had not seen before. The man grows frustrated at the small, nimble Drek as he barely dodges each attack, until eventually the line is broken. It is night by the time the fighting ends, and the attackers are fleeing with heavy losses. Nearby the guards who were keeping watch are found dead, their throats slit before they could sound the alarm.
+The battle begins to blur, the fire and blood overwhelm Drek's senses. He is fighting with the guard but knows not how long. Drek encounters a man several times in the fighting, each time he gets away. This man carries the largest shield Drek has ever seen made of a light but incredibly hard metal he had not seen before. The man grows frustrated at the small, nimble Drek as he barely dodges each attack. Fighting continues for what seemed like ages before a horn blasts from a man standing in the center of the town square, and as quickly as the attack begun it was over. The attackers quickly flee into the night.
+
+Where the man with the horn stood lay Dramund
+
+Nearby the guards who were keeping watch are found dead, their throats slit before they could sound the alarm.
 
 As the town works to put out the fires and begins tending to the wounded and dead, the Eye of Skuld Lake opens.
