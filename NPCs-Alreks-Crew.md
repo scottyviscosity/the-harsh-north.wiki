@@ -76,7 +76,7 @@ He isn't without his ambitions of course, and has made his close relationship wi
 - Tall for a woman (average height for a male), fit with broad shoulders
 - Gear: Arming Sword, Shield, Javelin, Medium Armor
 
-They say she was meant to have the golden voice, but something went wrong. She can sing a verse to made you bloody-minded and ready for battle, whisper a secret to drive you mad, or say a few words to stop you in your tracks; leave you standing dumb like a hog for the knife. She claims, when she uses the voice, she's just repeating what she hears in her dreams. Maybe that's why she don't sleep much.
+They say she was meant to have the golden voice, but something went wrong. She can sing a verse to make you bloody-minded and ready for battle, whisper a secret to drive you mad, or say a few words to stop you in your tracks; leave you standing dumb like a hog for the knife. She claims, when she uses the voice, she's just repeating what she hears in her dreams. Maybe that's why she don't sleep much.
 
 Sometimes a girl is touched by Mother War and is placed in the training square, taught to fight. As time goes on the girls are shouted, bullied, and beaten out and turn to gentler things until only the glorious flower of manhood remains. Women rarely pass the tests, swear oaths, an earn a place for themselves on raids, but Keil was never fit to stay at the hearth.
 
