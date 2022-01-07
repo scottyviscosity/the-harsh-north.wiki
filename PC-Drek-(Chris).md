@@ -26,7 +26,7 @@ Player Character: Chris
 | Move Silently (Dex) | 4 |  |
 | Sense Motive (Wis) | 1 | :heavy_check_mark: |
 | Spot (Wis) | 1 |  |
-| Survival (Wis) | 3 |  |
+| Survival (Wis) | 2 |  |
 | Swim (Str) | 1 |  |
 | Use Rope (Dex) | 1 | :heavy_check_mark: |
 
