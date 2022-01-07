@@ -1,9 +1,51 @@
-# Drekits "Drek" Amberbane - Chris
+# Drekits "Drek" Amberbane
+
+Player Character: Chris
 
 <!-- [[images/Kits-Chris.jpg]] -->
 <img src="images/Kits-Chris.jpg" alt="drawing" width="250"/>
 
-## Description
+- **Class:** Barbarian
+- **Stats:** Str 16, Dex 12, Con 14, Int 12, Wis 10, Cha 10
+- **Combat Style / Specialty:** Aggressive and fast, like to bullrush opponents to knock them to the ground and bash them in before they realize what hit em
+- **Default Defense:** Parry
+
+**Skills**
+
+| Skill Name | Ranks | Cross Class |
+| --- | --- | --- |
+| Appraise (Int) | 1 | :heavy_check_mark: |
+| Balance (Dex) | 2 | :heavy_check_mark: |
+| Climb (Str) | 2 |  |
+| Heal (Wis) | 1 | :heavy_check_mark: |
+| Hide (Dex) | 2 |  |
+| Intimidate (Cha) | 2 |  |
+| Jump (Str) | 2 |  |
+| Knowledge Geography (Int) | 1 | :heavy_check_mark: |
+| Listen (Wis) | 2 |  |
+| Move Silently (Dex) | 4 |  |
+| Sense Motive (Wis) | 1 | :heavy_check_mark: |
+| Spot (Wis) | 1 |  |
+| Survival (Wis) | 3 |  |
+| Swim (Str) | 1 |  |
+| Use Rope (Dex) | 1 | :heavy_check_mark: |
+
+**Feats**
+
+| Feat Name | Description |
+| --- | --- |
+| Power Attack | Before attack roll, choose to subtract a number from all melee attack rolls and add the same number to all damage rolls (up to base attack bonus), doubled if two handing a weapon (excluding light weapons) |
+| Cleave | Once per round if you drop an opponent, you may make another melee attack to an opponent within reach. Use the same Use same weapon and bonus as the attack that dropped previous opponent. |
+| Improved Sunder | When striking at object held by opponent, does not provoke attack of opportunity. Gain +4 bonus on attack roll make ot object held or carried by another character |
+| Improved Overrun | When performing the overrun action, the target may not choose to avoid. Gain a +4 bonus to Strength check to knock down opponent |
+
+**Flaws**
+
+| Flaw Name | Description |
+| --- | --- |
+| [Sentimental](https://www.d20pfsrd.com/traits/drawbacks/sentimental/) | You take a –2 penalty on Perception checks to avoid being surprised and on Reflex saving throws to avoid traps or hazards. |
+| [Impatient](https://www.d20pfsrd.com/traits/drawbacks/impatient/) | You can’t delay or ready actions, and if you are the last of your allies to act in a round of combat, you take a –1 penalty on ability checks, attack rolls, saving throws, and skill checks |
+## Overview
 
 Drek is a man in his 20s, shoulder length black hair which he keeps in a top-knot with the sides of his head shaven, and wears a leather vest and trousers. He is a blacksmith who learned from his father, but has since begun a mission to find who attacked his town when he was a boy. They bore the colors of Graelings, but with a sigil of a black wolf no one had seen before. It is Drek's goal to find the man responsible for this and get revenge.
 
