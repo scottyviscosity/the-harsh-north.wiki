@@ -1,14 +1,15 @@
 # Baersonling
 
-<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/a/a3/Wh_main_nor_baersonling_256.png/revision/latest/scale-to-width-down/256?cb=20160601173240" width="100"/>
+![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/a/a3/Wh_main_nor_baersonling_256.png/revision/latest/scale-to-width-down/192?cb=20160601173240)
 
 
 # Bjornling
 
-<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/3/30/Wh_main_nor_bjornling_256.png/revision/latest/scale-to-width-down/256?cb=20160601173246" width="100"/>
+![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/3/30/Wh_main_nor_bjornling_256.png/revision/latest/scale-to-width-down/192?cb=20160601173246)
 
 ## Bodvarr Strongfist
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/2e1fdb2c7b7b421181e1560ac2f87d14.jpg)
+![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/7/79/Wh2_main_grn_blue_vipers_crest.png/revision/latest/scale-to-width-down/128?cb=20171009134102)
 
 - Average height, lean frame
 - Gear: Hunting spear, Shield, Light Armor
@@ -22,10 +23,11 @@ A dependable ally and capable chief, Bodvar is one to look to when a friendly ha
 
 # Skaeling
 
-<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/b/bd/Wh_main_nor_skaeling_256.png/revision/latest/scale-to-width-down/256?cb=20160601173309" width="100"/>
+![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/b/bd/Wh_main_nor_skaeling_256.png/revision/latest/scale-to-width-down/192?cb=20160601173309)
 
 ## Odem Thorsson
 <img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/8726e7fc6d7048568d4693a4c1e8424e.jpg" alt="drawing" width="250"/>
+<img src="https://i.pinimg.com/564x/cc/35/08/cc3508d44c45df173dc58494ed01934f.jpg" width="128"/>
 
 - High King of Norsca, King of the Skaelings, Leader of Clan Wolfclaw
 - Above average height, evenly built
@@ -64,7 +66,8 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 `TODO: Some notes the party takes about this character...`
 
 ## Siggurd Three-ways
-![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/588226d704f84e61b002bc739590389b.jpg)
+![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/588226d704f84e61b002bc739590389b.jpg) 
+![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/4/48/Wh2_main_rogue_scourge_of_aq_crest.png/revision/latest/scale-to-width-down/128?cb=20171009134548)
 
 Siggurd can be a right mean bastard if you let yourself float to his bad side. Been kissed by Mother War herself, with a love for a fight and to see his foes in terror. He's seen a bit of the fire which is plain by the scars on his body. They say he was held up in a building during a raid that went sideways. The fuckers set the place ablaze and forced the hands of those men with him. Somehow, they fought their way out and were able to live to tell the tale. 
 
@@ -80,10 +83,11 @@ Siggurd is an experienced raider -- and quite famous for it truth be told. He's 
 
 # Sarl
 
-<img src="https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/1/17/Wh_main_nor_sarl_256.png/revision/latest/scale-to-width-down/256?cb=20160601173304" width="100"/>
+![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/1/17/Wh_main_nor_sarl_256.png/revision/latest/scale-to-width-down/192?cb=20160601173304)
 
 ## Grom-gil-Gorm, _The Breaker of Swords_
 <img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/b19131f25e184bab8085a64c032e9267.jpg" alt="drawing" width="250"/>
+![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/6/68/Dragon_Spine_Privateers.png/revision/latest/scale-to-width-down/128?cb=20181111111800)
 
 - Tall, almost twice as thick as a normal man with tree trunks for legs
 
