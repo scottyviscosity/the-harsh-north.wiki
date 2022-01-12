@@ -54,13 +54,7 @@ Drek is headstrong and is ready to throw himself into any situation before he kn
 
 When Drek turned 19 he left his village against his mother's wishes to search for the attackers that killed his father. He is quickly faced with reality that the world is a much larger place than his village, and he will need to learn proper fighting to survive. He joins Alrik's crew to hone his skills and continue his search for any clue that might lead to his father's murderer.
 
-> **DM's Reminder:**
-> - Start at level two, max hitpoints
-> - Don't forget to take [racial bonuses](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#races) into account for stats, skill points, and feats
-> - Page 39 in the "Level-Dependent Benefits" section shows max skill ranks and level dependent bonus feats and stat increases as you level.
-> - [Feats and Flaws](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
-> - [Contacts](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
-> - [Fate Points](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
+[[Chris' Cheat Sheet|Chris-Cheat-Sheet]]
 
 ## Description
 
