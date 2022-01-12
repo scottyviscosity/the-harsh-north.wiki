@@ -38,6 +38,7 @@ Player Character: Chris
 | Cleave | Once per round if you drop an opponent, you may make another melee attack to an opponent within reach. Use the same Use same weapon and bonus as the attack that dropped previous opponent. |
 | Improved Sunder | When striking at object held by opponent, does not provoke attack of opportunity. Gain +4 bonus on attack roll make ot object held or carried by another character |
 | Improved Overrun | When performing the overrun action, the target may not choose to avoid. Gain a +4 bonus to Strength check to knock down opponent |
+| Fighting-Madness | *Gained via Crimson Mist*. Once per day as a free action you can enter a fighting-madness. Gain +4 to Strength, +4 to Constitution and a +2 morale bonus on Will saving throws, and -2 penalty to Defense. Cannot use skills or abilities that require patience and concentration, including sneak attacks and finesse fighting. Lasts for rounds equal to 3 + your Con. |
 
 **Flaws**
 
