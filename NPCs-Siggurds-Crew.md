@@ -17,7 +17,7 @@ Siggurd is an experienced raider -- and quite famous for it truth be told. He's 
 `TODO: Some notes the party takes about this character...`
 
 ## Siggi Stoutspear
-![Avatar](../assets/avatars/6349f8d33e4f4f98b9d7baea52679c66.jpg)
+![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/6349f8d33e4f4f98b9d7baea52679c66.jpg)
 
 - Tall, medium build for a man
 - Gear: War Spear, Shield, Light Armor
@@ -31,7 +31,7 @@ The spear she carries was that of her father's and his father before him. The sp
 `TODO: Some notes the party takes about this character...`
 
 ## Jarvi Sorlisson
-![Avatar](../assets/avatars/6349f8d33e4f4f98b9d7baea52679c66.jpg)
+![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/6349f8d33e4f4f98b9d7baea52679c66.jpg)
 
 - Skaeling Noble, Cousin to Rand Thorsson
 - Above average height, medium build, scar on right eyebrow
