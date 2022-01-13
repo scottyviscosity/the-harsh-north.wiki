@@ -6,7 +6,7 @@
 
 **NPCs**
 
-* [[Alrik's Crew|NPCs-Alreks-Crew]]
+* [[Alrik's Dozen|NPCs-Alreks-Crew]]
 * [[Northern Clans|NPCs-Northern-Clans]]
 * [[Outlanders|NPCs-Outlanders]]
 * [[Southern Clans|NPCs-Southern-Clans]]
