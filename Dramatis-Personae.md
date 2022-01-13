@@ -6,4 +6,5 @@
 
 **Secondary Characters**
 - [Alrek's Dozen](NPCs-Alreks-Crew)
+- [Siggurd's Crew](NPCs-Siggurds-Crew)
 - [He-Who-Wears-No-Mask](NPCs-Northern-Clans#he-who-wears-no-mask)
