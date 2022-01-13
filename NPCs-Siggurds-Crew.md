@@ -31,7 +31,7 @@ The spear she carries was that of her father's and his father before him. The sp
 `TODO: Some notes the party takes about this character...`
 
 ## Jarvi Sorlisson
-![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/6349f8d33e4f4f98b9d7baea52679c66.jpg)
+![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/6ecfe05b9c9340b192f5bb7a741de366.jpg)
 
 - Skaeling Noble, Cousin to Rand Thorsson
 - Above average height, medium build, scar on right eyebrow
