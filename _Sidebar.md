@@ -6,10 +6,11 @@
 
 **NPCs**
 
-* [[Alrik's Dozen|NPCs-Alreks-Crew]]
 * [[Northern Clans|NPCs-Northern-Clans]]
 * [[Outlanders|NPCs-Outlanders]]
 * [[Southern Clans|NPCs-Southern-Clans]]
+  * [[Alrik's Dozen|NPCs-Alreks-Crew]]
+  * [[Siggurd's Crew|NPCs-Siggurds-Crew]]
 
 **Player Characters**
 
