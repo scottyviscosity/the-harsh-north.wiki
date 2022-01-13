@@ -65,17 +65,8 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 
 `TODO: Some notes the party takes about this character...`
 
-## Siggurd Three-ways
-![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/588226d704f84e61b002bc739590389b.jpg) 
-![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/4/48/Wh2_main_rogue_scourge_of_aq_crest.png/revision/latest/scale-to-width-down/128?cb=20171009134548)
-
-Siggurd can be a right mean bastard if you let yourself float to his bad side. Been kissed by Mother War herself, with a love for a fight and to see his foes in terror. He's seen a bit of the fire which is plain by the scars on his body. They say he was held up in a building during a raid that went sideways. The fuckers set the place ablaze and forced the hands of those men with him. Somehow, they fought their way out and were able to live to tell the tale. 
-
-Siggurd is an experienced raider -- and quite famous for it truth be told. He's known for his frequent, profitable incursions in Osterland and Sarl territory... even if his conflicts with Odem's rival, Grom-gil-Gorm, have been a recent disappointment. He competes for all who would wish to bend the High King's ear.
-
-**Notes**
-
-`TODO: Some notes the party takes about this character...`
+# Siggurd's Crew
+- [Siggurd's Crew](NPCs-Siggurds-Crew)
 
 # Alrek's Dozen
 - [Alrek's Dozen](NPCs-Alreks-Crew)
