@@ -1,3 +1,5 @@
+[Character Sheet](./assets/drek-character-sheet.pdf)
+
 These are a list of skills, abilities, etc. that are useful to remember so I don't have to scroll through a bajillion pages in the PDF for quick references
 
 Also, **DM's Reminder:**
