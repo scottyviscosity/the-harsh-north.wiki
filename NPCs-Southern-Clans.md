@@ -11,6 +11,7 @@
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/2e1fdb2c7b7b421181e1560ac2f87d14.jpg)
 ![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/7/79/Wh2_main_grn_blue_vipers_crest.png/revision/latest/scale-to-width-down/128?cb=20171009134102)
 
+- Jarl of Vidarheim
 - Average height, lean frame
 - Gear: Hunting spear, Shield, Light Armor
 
