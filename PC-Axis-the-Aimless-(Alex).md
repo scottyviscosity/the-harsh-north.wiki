@@ -16,7 +16,7 @@
 - **Skills:** Climb 5, Hide 5, Listen 5, Move Silently 5, Spot 5, Survival 5
 - **Feats:** Exotic Weapon Proficiency (Greatsword), Power Attack
 - **Flaws:** None
-- **Combat Style / Specialty:** Two axes when not taking an encounter seriously, greatsword when either the target is obviously a critical threat or Axis gets down to somewhere around half health.
+- **Combat Style / Specialty:** Two axes when not taking an encounter seriously, greatsword when either the target is obviously a critical threat or Axis gets down to somewhere around half health.  2 axes and one Greatsword.
 - **Default Defense:** Parry
 
 ## Backstory
