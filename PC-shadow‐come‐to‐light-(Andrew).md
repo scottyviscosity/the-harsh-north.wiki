@@ -17,7 +17,26 @@
 - **Combat Style / Specialty:** Finesse/Ranged
 - **Default Defense:** Dodge
 
-**Skills:**
+**Inventory**
+| Item | Notes |
+| --- | --- |
+| Leather Jerkin | |
+| Short Sword | |
+| Sling | |
+| Thieves Tools | |
+| Cloak | |
+| Doublet & Hose | |
+| Work Boots | |
+| Shirt & Braes | |
+| Hood | |
+| Costrel | 2 pints |
+| Belt Pouch | 0.25 cu ft |
+| Kit Bag | 1 cu ft |
+| Belt | |
+| Sling Bullets | 10 |
+
+
+**Skills**
 | Skill Name | Ranks | Cross Class |
 | --- | --- | --- |
 | Balance | 2
@@ -46,7 +65,7 @@
 |  Tumble | 1 | :heavy_check_mark: |
 |  Use Rope | 2 | :heavy_check_mark: |
 
-**Feats:**
+**Feats**
 
 | Feat Name | Description |
 | --- | --- |
@@ -56,7 +75,7 @@
 | Precise Shot | (No penalty for firing into melee) |
 | Ranged Finesse | (Bypass armor with a bow) |
 
-**Flaws:**
+**Flaws**
 | Flaw Name | Description |
 | --- | --- |
 | Bitter | (-1 healing from ally's class feature/spell/spell-like ability) |
