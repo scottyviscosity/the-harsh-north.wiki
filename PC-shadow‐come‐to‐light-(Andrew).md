@@ -90,6 +90,12 @@ Other details:
 - Motivation: Will one day return to his clan and kill the leader so he can reunite with his mother and sisters who remain
 - Alrik's Crew likes him and seem to trust him as he's never led them astray.  Seem both uneasy and relieved that he's on their side when things get heated
 
+#### Named Man
+
+Shadow is a named man due to his time as an assassin.  He has a high body count, as do we all, but is more well-known for killing those who request he kill women and children over the sins of others and those who mistreat women and children for their pleasure.
+
+**TODO:** Consider adding story here
+
 ### _Short Story Title_ (optional) (In Progress)
 
 > If you like to write little flavorful short stories based on some significant event in your backstory, this is where you could write them
