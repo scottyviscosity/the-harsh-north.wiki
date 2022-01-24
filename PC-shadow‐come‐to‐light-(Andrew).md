@@ -14,41 +14,52 @@
 
 - **Class:** Rogue
 - **Stats:** Str 12, Dex 18, Con 10, Int 14, Wis 8, Cha 12
-- **Skills:**
-  - Balance 2
-  - Climb 3
-  - Concentration 1
-  - Craft (Herbalism) 1
-  - Decipher Script 1
-  - Diplomacy 2
-  - Disable Device 1
-  - Escape Artist 2
-  - Forgery 1
-  - Gather Information 2
-  - Hide 3
-  - Intimidate 4
-  - Jump 2
-  - Knowledge (Arcana) 1
-  - Knowledge (Local) 1
-  - Knowledge (Nobility) 1
-  - Listen 4
-  - Move Silently 3
-  - Open Lock 3
-  - Search 2
-  - Sense Motive 4
-  - Sleight of Hand 1
-  - Spot 1
-  - Tumble 1
-  - Use Rope 2
-- **Feats:**
-  - Eyes of the Cata (See well in low-light)
-  - Point Blank Shot (+1 on ATK/DMG rolls up to 30ft)
-  - Rapid Shot (2 shots per round)
-  - Precise Shot (No penalty for firing into melee)
-  - Ranged Finesse (Bypass armor with a bow)
-- **Flaws:**
-  - Bitter (-1 healing from ally's class feature/spell/spell-like ability)
-  - Burned (–1 penalty on saving throws against fire effects and when adjacent to open flames or are on fire, you take a –1 penalty on all attack rolls, saving throws, and skill checks until you spend an entire round away from fire. Not cumulative. (An instantaneous fire effect adjacent to you or affecting you causes this penalty to apply until 1 round after it is gone.))
+
+**Skills:**
+| Skill Name | Ranks | Cross Class |
+| --- | --- | --- |
+| Balance | 2
+|  Climb | 3 | :heavy_check_mark: |
+|  Concentration | 1 | :heavy_check_mark: |
+|  Craft (Herbalism) | 1 | :heavy_check_mark: |
+|  Decipher Script | 1 | :heavy_check_mark: |
+|  Diplomacy | 2 | :heavy_check_mark: |
+|  Disable Device | 1 | :heavy_check_mark: |
+|  Escape Artist | 2 | :heavy_check_mark: |
+|  Forgery | 1 | :heavy_check_mark: |
+|  Gather Information | 2 | :heavy_check_mark: |
+|  Hide | 3 | :heavy_check_mark: |
+|  Intimidate | 4 | :heavy_check_mark: |
+|  Jump | 2 | :heavy_check_mark: |
+|  Knowledge (Arcana) | 1 | :heavy_check_mark: |
+|  Knowledge (Local) | 1 | :heavy_check_mark: |
+|  Knowledge (Nobility) | 1 | :heavy_check_mark: |
+|  Listen | 4 | :heavy_check_mark: |
+|  Move Silently | 3 | :heavy_check_mark: |
+|  Open Lock | 3 | :heavy_check_mark: |
+|  Search | 2 | :heavy_check_mark: |
+|  Sense Motive | 4 | :heavy_check_mark: |
+|  Sleight of Hand | 1 | :heavy_check_mark: |
+|  Spot | 1 | :heavy_check_mark: |
+|  Tumble | 1 | :heavy_check_mark: |
+|  Use Rope | 2 | :heavy_check_mark: |
+
+**Feats:**
+
+| Feat Name | Description |
+| --- | --- |
+| Eyes of the Cata | (See well in low-light) |
+| Point Blank Shot | (+1 on ATK/DMG rolls up to 30ft) |
+| Rapid Shot | (2 shots per round) |
+| Precise Shot | (No penalty for firing into melee) |
+| Ranged Finesse | (Bypass armor with a bow) |
+
+**Flaws:**
+| Flaw Name | Description |
+| --- | --- |
+| Bitter | (-1 healing from ally's class feature/spell/spell-like ability) |
+| Burned | (–1 penalty on saving throws against fire effects and when adjacent to open flames or are on fire, you take a –1 penalty on all attack rolls, saving throws, and skill checks until you spend an entire round away from fire. Not cumulative. (An instantaneous fire effect adjacent to you or affecting you causes this penalty to apply until 1 round after it is gone.)) |
+
 - **Combat Style / Specialty:**
   - Finesse/Ranged
 - **Default Defense:** Dodge
