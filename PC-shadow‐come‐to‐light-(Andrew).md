@@ -14,6 +14,8 @@
 
 - **Class:** Rogue
 - **Stats:** Str 12, Dex 18, Con 10, Int 14, Wis 8, Cha 12
+- **Combat Style / Specialty:** Finesse/Ranged
+- **Default Defense:** Dodge
 
 **Skills:**
 | Skill Name | Ranks | Cross Class |
@@ -59,10 +61,6 @@
 | --- | --- |
 | Bitter | (-1 healing from ally's class feature/spell/spell-like ability) |
 | Burned | (–1 penalty on saving throws against fire effects and when adjacent to open flames or are on fire, you take a –1 penalty on all attack rolls, saving throws, and skill checks until you spend an entire round away from fire. Not cumulative. (An instantaneous fire effect adjacent to you or affecting you causes this penalty to apply until 1 round after it is gone.)) |
-
-- **Combat Style / Specialty:**
-  - Finesse/Ranged
-- **Default Defense:** Dodge
 
 ## Backstory
 
