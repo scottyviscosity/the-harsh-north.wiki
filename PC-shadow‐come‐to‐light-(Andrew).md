@@ -39,31 +39,31 @@
 **Skills**
 | Skill Name | Ranks | Cross Class |
 | --- | --- | --- |
-| Balance | 2
-|  Climb | 3 | :heavy_check_mark: |
+| Balance | 2 | |
+|  Climb | 3 | |
 |  Concentration | 1 | :heavy_check_mark: |
-|  Craft (Herbalism) | 1 | :heavy_check_mark: |
-|  Decipher Script | 1 | :heavy_check_mark: |
-|  Diplomacy | 2 | :heavy_check_mark: |
-|  Disable Device | 1 | :heavy_check_mark: |
-|  Escape Artist | 2 | :heavy_check_mark: |
-|  Forgery | 1 | :heavy_check_mark: |
-|  Gather Information | 2 | :heavy_check_mark: |
-|  Hide | 3 | :heavy_check_mark: |
-|  Intimidate | 4 | :heavy_check_mark: |
-|  Jump | 2 | :heavy_check_mark: |
-|  Knowledge (Arcana) | 1 | :heavy_check_mark: |
-|  Knowledge (Local) | 1 | :heavy_check_mark: |
-|  Knowledge (Nobility) | 1 | :heavy_check_mark: |
-|  Listen | 4 | :heavy_check_mark: |
-|  Move Silently | 3 | :heavy_check_mark: |
-|  Open Lock | 3 | :heavy_check_mark: |
-|  Search | 2 | :heavy_check_mark: |
-|  Sense Motive | 4 | :heavy_check_mark: |
-|  Sleight of Hand | 1 | :heavy_check_mark: |
-|  Spot | 1 | :heavy_check_mark: |
-|  Tumble | 1 | :heavy_check_mark: |
-|  Use Rope | 2 | :heavy_check_mark: |
+|  Craft (Herbalism) | 1 | |
+|  Decipher Script | 1 | |
+|  Diplomacy | 2 | |
+|  Disable Device | 1 | |
+|  Escape Artist | 2 | |
+|  Forgery | 1 | |
+|  Gather Information | 2 | |
+|  Hide | 3 | |
+|  Intimidate | 4 | |
+|  Jump | 2 | |
+|  Knowledge (Arcana) | 1 | |
+|  Knowledge (Local) | 1 | |
+|  Knowledge (Nobility) | 1 | |
+|  Listen | 4 | |
+|  Move Silently | 3 | |
+|  Open Lock | 3 | |
+|  Search | 2 | |
+|  Sense Motive | 4 | |
+|  Sleight of Hand | 1 | |
+|  Spot | 1 | |
+|  Tumble | 1 | |
+|  Use Rope | 2 | |
 
 **Feats**
 
