@@ -12,6 +12,10 @@ Siggurd can be a right mean bastard if you let yourself float to his bad side. B
 
 Siggurd is an experienced raider -- and quite famous for it truth be told. He's known for his frequent, profitable incursions in Osterland and Sarl territory... even if his conflicts with Odem's rival, Grom-gil-Gorm, have been a recent disappointment. He competes for all who would wish to bend the High King's ear.
 
+**Hand Tattoo**
+
+<img src="https://static.demilked.com/wp-content/uploads/2021/03/viking-tattoo-designs-fb44.png" width="250"/>
+
 **Notes**
 
 `TODO: Some notes the party takes about this character...`
