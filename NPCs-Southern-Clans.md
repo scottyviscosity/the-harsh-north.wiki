@@ -27,7 +27,7 @@ A dependable ally and capable chief, Bodvar is one to look to when a friendly ha
 ![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/b/bd/Wh_main_nor_skaeling_256.png/revision/latest/scale-to-width-down/192?cb=20160601173309)
 
 ## Odem Thorsson
-<img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/8726e7fc6d7048568d4693a4c1e8424e.jpg" alt="drawing" width="250"/>
+![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/8726e7fc6d7048568d4693a4c1e8424e.jpg)
 <img src="https://i.pinimg.com/564x/cc/35/08/cc3508d44c45df173dc58494ed01934f.jpg" width="128"/>
 
 - High King of Norsca, King of the Skaelings, Leader of Clan Wolfclaw
@@ -56,7 +56,7 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 `TODO: Some notes the party takes about this character...`
 
 ## Brand Thorsson
-<img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/aac7df0b4f6b477dbd16d61b297e4299.jpg" alt="drawing" width="250"/>
+![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/aac7df0b4f6b477dbd16d61b297e4299.jpg)
 
 - Odem's Hier, Heir to Clan Wolfclaw
 - Above average height, evenly built but a thick base
@@ -78,7 +78,7 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 ![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/1/17/Wh_main_nor_sarl_256.png/revision/latest/scale-to-width-down/192?cb=20160601173304)
 
 ## Grom-gil-Gorm, _The Breaker of Swords_
-<img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/b19131f25e184bab8085a64c032e9267.jpg" alt="drawing" width="250"/>
+![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/b19131f25e184bab8085a64c032e9267.jpg)
 ![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/e/eb/Wh2_main_rogue_wrath_of_nature_crest.png/revision/latest/scale-to-width-down/128?cb=20171009134616)
 
 - The Breaker of Swords, Jarl of Sunderholm
