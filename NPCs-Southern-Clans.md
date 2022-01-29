@@ -79,7 +79,6 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 
 ## Grom-gil-Gorm, _The Breaker of Swords_
 <img src="https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/b19131f25e184bab8085a64c032e9267.jpg" alt="drawing" width="250"/>
-
 ![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/e/eb/Wh2_main_rogue_wrath_of_nature_crest.png/revision/latest/scale-to-width-down/128?cb=20171009134616)
 
 - The Breaker of Swords, Jarl of Sunderholm
@@ -108,7 +107,6 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 
 ## Geo Glad "Fingers"
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/36dbf5ea884c48dbb6479cfd5d97f98a.jpg)
-
 ![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/6/68/Dragon_Spine_Privateers.png/revision/latest/scale-to-width-down/128?cb=20181111111800)
 
 - Short, pot bellied man with olive skin
