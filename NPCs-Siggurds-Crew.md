@@ -23,6 +23,7 @@ Siggurd is an experienced raider -- and quite famous for it truth be told. He's 
 ## Siggi Stoutspear
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/6349f8d33e4f4f98b9d7baea52679c66.jpg)
 
+- Siggurd's Second
 - Tall, medium build for a man
 - Gear: War Spear, Shield, Light Armor
 

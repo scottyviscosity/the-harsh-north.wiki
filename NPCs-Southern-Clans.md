@@ -109,6 +109,7 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/36dbf5ea884c48dbb6479cfd5d97f98a.jpg)
 ![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/6/68/Dragon_Spine_Privateers.png/revision/latest/scale-to-width-down/128?cb=20181111111800)
 
+- Captain of the Wind Serpent
 - Short, pot bellied man with olive skin
 - Gear: Cutlass, Light Armor
 
