@@ -1,6 +1,6 @@
 **Primary Characters**
 - [Odem Thorsson](NPCs-Southern-Clans#odem-thorsson)
-- [Ulfrik Thorsson](NPCs-Southern-Clans#brand-thorsson)
+- [Rand Thorsson](NPCs-Southern-Clans#rand-thorsson)
 - [Grom-gil-Gorm, _The Breaker of Swords_](NPCs-Southern-Clans#grom-gil-gorm-_the-breaker-of-swords_)
 - [Urul Bloodless](NPCs-Northern-Clans#urul-bloodless)
 

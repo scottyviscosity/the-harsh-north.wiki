@@ -47,7 +47,7 @@ Once the fighting in the ports had concluded, Odem caved to temptation and chose
 
 It has been more than two decades now. Norsca and the Skaeling in particular have enjoyed relative peace and prosperity. Seeking to improve life for all Norscans, Odem has commissioned great public works throughout Norsca mimicking those found by their Southern Neighbors. Projects ranged from improving roads, clearing more farmland, and strengthening defenses. A noble vision to be sure... if you ignore the reality that most of this work has seemed to primarily benefit Skaeling lands.
 
-As he concludes many of the projects which will define Odem's reign as High Kind, Odem's focus has shifted to securing Hunlaf's chair for his son, Brand. Throughout the years of prosperity, Odem's grip on Norsca has diminished as the Carls turned from lives of war to lives of plenty. Many of the grizzled men who made of Odem's Named Men during his early reign have retired or passed on. He is obsessed with giving his son the opportunity he needs to make a name of his own, and surrounding him with Named Men of his own who may help him secure Norsca.
+As he concludes many of the projects which will define Odem's reign as High Kind, Odem's focus has shifted to securing Hunlaf's chair for his son, Rand. Throughout the years of prosperity, Odem's grip on Norsca has diminished as the Carls turned from lives of war to lives of plenty. Many of the grizzled men who made of Odem's Named Men during his early reign have retired or passed on. He is obsessed with giving his son the opportunity he needs to make a name of his own, and surrounding him with Named Men of his own who may help him secure Norsca.
 
 Other strong leaders within the major clans have begun squabbling amongst themselves again, ignoring Odem's decrees for peace. With the forces of the Skaeling diminished as they are, Odem is without the ability to enforce order across so many competing forces. Perhaps he is blind to the change which has already begun, or perhaps he still believes his family can regain the control they once enjoyed, time will only tell.
 
@@ -55,7 +55,7 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 
 `TODO: Some notes the party takes about this character...`
 
-## Brand Thorsson
+## Rand Thorsson
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/aac7df0b4f6b477dbd16d61b297e4299.jpg)
 
 - Odem's Hier, Heir to Clan Wolfclaw
