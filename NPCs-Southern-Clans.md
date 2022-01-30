@@ -62,7 +62,7 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 - Above average height, evenly built but a thick base
 - Gear: Broadsword, Shield, Heavy Armor
 
-The King in Waiting  is viewed as an entitled and spoiled prince. He lives in the High King's shadow and enjoys the pleasure of nobility with none of the hardships. While he has earned his shield and is a competent fighter, he has yet to truly be tested; a fact that irks him greatly as his father refuses to leave any light for him to grow in.
+The King in Waiting is viewed as an entitled and spoiled prince. He lives in the High King's shadow and enjoys the pleasure of nobility with none of the hardships. While he has earned his shield and is a competent fighter, he has yet to truly be tested; a fact that irks him greatly as his father refuses to leave any light for him to grow in.
 
 Rand is quite popular when it comes to social circles, often taken for an easy mark and a quick way to gain the High King's ear. He spends much of his time womanizing, gambling, and feasting rather than tending to matters of any importance. The one exception to This recreation is the training square, where Rand shows promise of becoming him father's equal. 
 
