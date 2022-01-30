@@ -123,7 +123,7 @@ Grom has made it clear that he will kneel to no man; a point he has made in Odem
 - Short, pot bellied man with olive skin
 - Gear: Cutlass, Light Armor
 
-The half-Bretonian spends more of his time as the merchant captain of the Wind Serpent, though he does regularly find himself along on impromptu raids as opportunities present themselves. That's what you could call him; an opportunist. Some have said he'd steal the rot off a corpse, but what would they know of the intricacies of business? Sure somebody's always gotta take on the losing side of a deal for there to be a winner, but how else will Fingers come across enough coin to make his retirement back in Bretonnia, away from all this nonsense?
+The half-Bretonian spends most of his time as the merchant captain of the Wind Serpent, though he does regularly find himself along on impromptu raids as opportunities present themselves. That's what you could call him; an opportunist. Some have said he'd steal the rot off a corpse, but what would they know of the intricacies of business? Sure somebody's always gotta take on the losing side of a deal for there to be a winner, but how else will Fingers come across enough coin to make his retirement back in Bretonnia, away from all this nonsense?
 
 ## Rigrat
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/e3cf31d396e74c4996366601558b5822.jpg)
