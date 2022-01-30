@@ -82,7 +82,7 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 ![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/e/eb/Wh2_main_rogue_wrath_of_nature_crest.png/revision/latest/scale-to-width-down/128?cb=20171009134616)
 
 - Sarl Chief, Jarl of Sunderholm
-- Tall, almost twice as thick as a normal man with tree trunks for legs
+- Tall, almost twice as thick as a normal man with tree trunks for legs, and a chain of pommels around his kneck
 
 It requires a special breed of Northmen to take root in the high places. The land is treacherous, the weather intense, and older dangers permeate the mountains than your average frost troll. Be it superstition or rooted in truth, the Hillmen's keen understanding of the mystical side of the Norscan peninsula sets them apart from their more cosmopolitan cousins. To them, the Old Ways have yet to fade and still dominate every aspect of their lives.
 
