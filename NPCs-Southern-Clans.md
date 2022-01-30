@@ -39,7 +39,7 @@ It is Odem Thorsson who sits upon Hunlaf's chair in Olricstaad. The leader of Cl
 
 Odem's father, Erik, was a strong king but Norsca had suffered several defeats at the hands of the empire as they pushed north claiming numerous key ports across the southern border, establishing a foothold in southeastern Sarl lands along the River Dypvann (Groene), and settling a fortress town there called Gotland. Erik died in a failed attempt to push the Empire out of the Sarl foothold in a single decisive battle. 
 
-Avoiding the temptation to throw his forces upon the fortress his father failed to take, Odem instead saw pushing the empire out of the various ports throughout the South as his highest priority. This way the war effort could be focused on the entrenched Empire forces in Southern Sarl lands. Unfortunately, his gamble left the Sarls to fend for themselves.
+Avoiding the temptation to throw his forces upon the fortress his father failed to take, Odem instead saw pushing the empire out of the various ports throughout the South as his highest priority. This way the war effort could be focused on the entrenched Empire forces in Southern Sarl lands. Unfortunately, his gamble left the Sarls to fend for themselves until the High King's forces could return to support them.
 
 Once the fighting in the ports had concluded, Odem caved to temptation and chose to turn south and raid the homeland of the Empire in an effort to drain them of thirst for Norscan land and conflict. Ultimately the Empire was driven out of Norsca and most of the North saw him as a liberator. However, the Sarls were embittered and saw Odem as an opportunist building his name on the heap of Sarl bodies who died without aid.
 
@@ -81,10 +81,16 @@ Other strong leaders within the major clans have begun squabbling amongst themse
 ![Avatar](https://github.com/scottyviscosity/the-harsh-north/blob/main/assets/avatars/b19131f25e184bab8085a64c032e9267.jpg)
 ![](https://static.wikia.nocookie.net/totalwarhammer_gamepedia/images/e/eb/Wh2_main_rogue_wrath_of_nature_crest.png/revision/latest/scale-to-width-down/128?cb=20171009134616)
 
-- The Breaker of Swords, Jarl of Sunderholm
+- Sarl Chief, Jarl of Sunderholm
 - Tall, almost twice as thick as a normal man with tree trunks for legs
 
-`TODO: description of the character and his motivations...`
+It requires a special breed of Northmen to take root in the high places. The land is treacherous, the weather intense, and older dangers permeate the mountains than your average frost troll. Be it superstition or rooted in truth, the Hillmen's keen understanding of the mystical side of the Norscan peninsula sets them apart from their more cosmopolitan cousins. To them, the Old Ways have yet to fade and still dominate every aspect of their lives.
+
+No Hillman chief embodies this way of life like Grom-gil-Gorm. He is called The Breaker of Swords, for he wears about his kneck a chain laden with the pommels of those what fell at his hands in the circle or in challenge upon the battlefield. Burdened with more'n a score of dead men's hilts, he seems to covet his enemies rather than his friends. As he is fond of saying, _"one should choose one's enemies carefully, for they will be with you longer than your friends."_
+
+Grom's attentions have lingered long upon no enemy more than the High King himself. In his long years of breeding rivalries and stoking the fan of war, Grom has found just cause to both respect and hate the High King. The High King's refusal to honor his word and join the fight to retake the fortress at Gotland was choice enough for Grom. But the many years of power struggles, slights, and skirmishes since have done nothing but fuel the fire within Grom.
+
+Grom has made it clear that he will kneel to no man; a point he has made in Odem's presence repeatedly. 
 
 **Notes**
 
