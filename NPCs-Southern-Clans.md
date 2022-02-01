@@ -132,3 +132,5 @@ The half-Bretonian spends most of his time as the merchant captain of the Wind S
 - Gear: Hatchet, Cutlass, Light Armor
 
 A prime example of what it means to live the life of a raider, Rigrat has served on merchant vessels, lead raids in the Old World, and even held out sieges. He'll never pass at the opportunity for a drink, or to pass off his work to others. A wiser man might think he actually avoids conflict, but he'll only tell you he's waiting for the opportune moment. He lives for excitement, but most of all glory.
+
+His wolfish grin shows a mouth full of rotten, mangled teeth -- many of which have been sawn down in the typical self mutilation of one who's seen plenty of action. Each line on a tooth is said to mark a raid turned bloody. By the virtual lack of an unaltered tooth in his skull, any man can see this is as seasoned Carl as you'll come by.
