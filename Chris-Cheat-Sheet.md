@@ -10,6 +10,15 @@ Also, **DM's Reminder:**
 > - [Contacts](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
 > - [Fate Points](https://github.com/scottyviscosity/the-harsh-north/blob/main/character-creation.md#featsflaws)
 
+## Common Combat Calculations
+
+Charge + Overrun opponent
+
+- Performing Overrun:    +2 to STR check if part of charge
+- Improved Oveerrun:     +4 to STR check, enemy cannot avoid
+- Crimson Mist:          +4 STR, +4 CON (+2/LVL temporary hp), +2 Will save, -2 Defense
+- Charge:                +2 Attack rolls, -2 Defense
+
 ## Feat
 
 | Feat Name | Description |
