@@ -134,3 +134,24 @@ The half-Bretonian spends most of his time as the merchant captain of the Wind S
 A prime example of what it means to live the life of a raider, Rigrat has served on merchant vessels, lead raids in the Old World, and even held out sieges. He'll never pass at the opportunity for a drink, or to pass off his work to others. A wiser man might think he actually avoids conflict, but he'll only tell you he's waiting for the opportune moment. He lives for excitement, but most of all glory.
 
 His wolfish grin shows a mouth full of rotten, mangled teeth -- many of which have been sawn down in the typical self mutilation of one who's seen plenty of action. Each line on a tooth is said to mark a raid turned bloody. By the virtual lack of an unaltered tooth in his skull, any man can see this is as seasoned Carl as you'll come by.
+
+**Trial and Origin of Name**
+<details>
+  <summary>Show details</summary>
+
+  I was raised on the farmstead West near Frost in Bjornling territory. The plow weren't much to my liking seeing as you get naught but scraps for all the blood you put in. I quickly saw myself off to Frost and started serving at the wharf there. I learned the skill of seafaring in pieces off the crews coming and going.
+
+  It weren't long before I joined a crew myself. I knew a test was to be had should I ever expect to raid, but I had no idea the tradition on many ships extended to men (and women -- sorry darling) looking to sail as crew in general.
+
+  Well the senior men on the crew must've known I hadn't taken the test, but they didn't say nothing... At least not until we were well under way and they could rat me out to the captain. Young lad on a ship with hardened men -- named men... and a test to be taken.
+
+  What with the cargo, the thirty Carls, and slaves at the oar, there was hardly enough room to walk on deck, much less have a fight -- and that's if you knew what you were about. They paired me up with a right mean bastard. White-eye they called him. He kicked me all around that ship till my body was bruised and I felt I could hardly raise to parry another blow. Had me shitting myself so bad I scampered up the mast to avoid him. He came after me thinking give the rest of the boys the show they were looking for, but I had the good sense to show him the boot on the way up. He fell and broke his back on the corner of a crate.
+
+  White-eye never walked again. The boys blamed me for what happened. Had to watch my back the whole journey, blade in hand. They called me rat the whole way. Then turned it to Rigrat.
+
+  I kissed the beaches when we landed and found another captain quick as you like. But those bastards weren't to let it go so easy. They told the new crew what had happened and the name stuck. I watched my back for a season after that until they finally came to settle the score. I had a few skirmishes under my belt by that time and was ready for em.
+
+  _(Smiling as if having conveyed the fond memories of a cherish youth, Rigrat sighed.)_
+
+  Aye, but that was a long, long time ago. And I've seen plenty more action since for my part.
+</details>

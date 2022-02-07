@@ -104,7 +104,7 @@ A quiet man, who only says what need be said. He's got a talent for stating the 
 - Barrel chested and tall with long arms
 - Gear: 2 Knives, Light Armor
 
-Rue plays a critical role in the crew given his unique ability to turn nearly any pile of random food bits into an edible, if not tastey, dish. Though if you ask him to elaborate on just how he approaches the task, you'll get a distant look of confusion and a questionably coherent response.
+Rue plays a critical role in the crew given his unique ability to turn nearly any pile of random food bits into an edible, if not tasty, dish. Though if you ask him to elaborate on just how he approaches the task, you'll get a distant look of confusion and a questionably coherent response.
 
 Rue has been with the crew for only a short while, but has settled in nicely. The only friction coming when schedules are changed abruptly, an item is not in it's proper place, or important tasks are not performed in the correct order. 
 
