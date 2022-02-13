@@ -48,7 +48,10 @@ Player Character: Chris
 | [Impatient](https://www.d20pfsrd.com/traits/drawbacks/impatient/) | You can’t delay or ready actions, and if you are the last of your allies to act in a round of combat, you take a –1 penalty on ability checks, attack rolls, saving throws, and skill checks |
 ## Overview
 
-Drek is a man in his 20s, shoulder length black hair which he keeps in a top-knot with the sides of his head shaven, and wears a leather vest and trousers. He is a blacksmith who learned from his father, but has since begun a mission to find who attacked his town when he was a boy. They bore the colors of Graelings, but with a sigil of a black wolf no one had seen before. It is Drek's goal to find the man responsible for this and get revenge.
+Drek is a man in his 20s, shoulder length black hair which he keeps in a top-knot with the sides of his head shaven, and wears a leather vest and trousers. He is a blacksmith who learned from his father, but has since begun a mission to find who attacked his town when he was a boy. They bore the colors of Graelings, but with a sigil of a white skull on a red and black shield no one had seen before. It is Drek's goal to find the man responsible for this and get revenge.
+
+
+<img src="images/drek-assassin-crest.jpg" alt="drawing" width="250"/>
 
 Drek is headstrong and is ready to throw himself into any situation before he knows where he'll land.
 
@@ -72,7 +75,7 @@ It is the festival celebrating the Awakening of the Eye, an event marking the da
 
 Upon reaching the center of the square Drek can see all of the festivities: street vendors selling food from all corners of Norsca, dancing under the maypole, and people of all ages raising their mugs to the drums and chorus of the song. Near the center of the square is the wooden effigy shaped like a boar which will be burned at sunset. The flames will keep the townsfolk warm until the moon reaches it's peak and The Eye opens, ready to feast and begin a new year. The elders and children usually head home by this point, while the rest try their hardest to assist the brew masters in draining the last dregs from their kegs to so they can start crafting their next batch of mead in two year's time.
 
-Drek is still too young to join his parents in that particular tradition though, but the rumble in his belly isn't interested in that anyways. He makes his way across the yard past the line of musicians drumming for the music to where the food vendors are handing out Lefse and spiced meat.
+Drek is still too young to join his parents in that particular tradition though, but the rumble in his belly isn't interested in that anyways. He makes his way across the yard past the line of musicians drumming for the music to where the food vendors are handing out lefse and spiced meat.
 
 "How will you pay?"
 
@@ -88,7 +91,7 @@ Dreks notices the effigy has been lit, a roaring flame of blue and orange twisti
 
 *thud*
 
-He is startled by the sound again, and looks around; everyone in the crowd has stopped moving and has begun looking at Drek. The glow of the fire illuminates the crowd casting long shadows in every direction, the flames begin to grow sucking the air around him in a flurry as it consumes and grows. Inside the fire the effigy collapses, the rubble barely visible through the flames. The brush and firewood burn away to reveal a throne, and upon it sits a bloodied man chained by iron shackles. Despite the flames he is sitting defiantly, eyes closed and waiting. In a moment the figure turns his head towards Drek and opens his eyes.
+He is startled by the sound again, and looks around; everyone in the crowd has stopped moving and has begun looking at Drek. The glow of the fire illuminates the crowd casting long shadows in every direction, the flames begin to grow sucking the air around him in a flurry as it consumes and grows. Inside the fire the effigy collapses, the rubble barely visible through the flames. The brush and firewood burn away to reveal a high backed chair, incredibly unburnt from the flames. Draped across the back is a large black wolf pelt, it's eyes seem to stare directly into Drek's own, with a bloodied man chained by iron shackles sitting underneath it. Despite the shekels and flames he is sitting defiantly, eyes closed and waiting. In a moment the figure turns his head towards Drek and opens his eyes.
 
 *thud*
 
