@@ -17,7 +17,7 @@
 * [[Axis the Aimless (Alex)|PC-Axis-the-Aimless-(Alex)]]
 * [[Drek (Chris)|PC-Drek-(Chris)]]
 * [[Shadow Come To Light (Andrew)|PC-shadow‐come‐to‐light-(Andrew)]]
-* [[Bjorn Soldgren (Jared)|PC--Bjorn-Soldgren-(Jared)]]
+* [[Bjorn Soldgren (Jared)|PC-Bjorn-Soldgren-(Jared)]]
 
 **Other**
 
